@@ -144,9 +144,8 @@ var $exe = {
         $exe.hasTooltips();
         $exe.math.init();
         $exe.mermaid.init();
-        setTimeout(function(){
-            $exe.dl.init(); // #1603
-        }, 0);
+        $exe.dl.init();
+        $exe.sfHover();
         // Add a zoom icon to the images using CSS
         $("a.exe-enlarge").each(function (i) {
             var e = $(this);
